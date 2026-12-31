@@ -33,7 +33,7 @@ a:hover{text-decoration-thickness:2px}
 
 /* Reise: das MacBook bleibt im Bild, die Texte ziehen vorbei. Jede Szene hat eigenes Licht. */
 .reise{--hell:var(--licht);--tief:var(--grund);position:relative;background:var(--tief);transition:--hell .8s}
-.reise[data-s="1"]{--hell:#857355}
+.reise[data-s="1"]{--hell:color-mix(in srgb,#3cba93,var(--grund) var(--m))}
 .reise[data-s="2"]{--hell:color-mix(in srgb,#4584de,var(--grund) var(--m))}
 .reise[data-s="3"]{--hell:color-mix(in srgb,#d97a55,var(--grund) var(--m))}
 .reise[data-s="4"]{--hell:color-mix(in srgb,#8668d6,var(--grund) var(--m))}
