@@ -135,6 +135,7 @@ footer .mail{font-size:clamp(23px,4.6vw,62px);font-weight:560;letter-spacing:-.0
 /* Platz lassen für das feste Menü rechts oben */
 @media(min-width:861px){.anzeige{max-width:calc(100% - 550px);min-width:300px;min-height:4.2em}}
 @media(max-width:1180px){.reihe button{font-size:14px;padding-inline:5px}.reihe small{font-size:12px}.reihe{grid-template-columns:7.4em minmax(0,1fr)}.reihe ul{gap:6px}}
+@media(min-width:861px) and (max-width:1060px){.reihe .lang{flex-wrap:wrap;gap:14px 6px}.reihe .lang li{flex-basis:22%}.weg time{font-size:12.5px}.weg p{font-size:13.5px}.weg h3{font-size:15px}}
 @media(max-width:860px){
   .top nav{position:relative;top:0;right:0;width:100%;justify-content:space-between;margin-top:6px;font-size:14px;box-shadow:inset 0 1px 0 #ffffff24,0 5px 0 #0c0908,0 9px 16px #0008}
   .sprache{position:relative;top:0;right:0;padding:3px;border-radius:13px}

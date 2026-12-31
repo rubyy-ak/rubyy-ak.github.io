@@ -129,7 +129,7 @@ const WO = {
   r: ['Java', 'TypeScript', 'HTML', 'CSS', 'OOP', 'Spring Boot', 'Vue.js', 'JavaFX', 'JUnit', 'Vitest', 'Git', 'GitHub', 'GitHub Actions', 'Claude Code'],
   s: ['Java', 'JavaScript', 'HTML', 'CSS', 'OOP', 'SQL', 'Spring Boot', 'JavaFX', 'JUnit', 'Git', 'GitHub', 'GitHub Actions', 'Claude Code'],
   n: ['HTML', 'Bedrohungsanalyse'],
-  m: ['Scrum', 'Jira', 'Nutzwertanalyse'],
+  m: ['Scrum', 'Jira', 'Nutzwertanalyse', 'Wirtschaftlichkeitsrechnung'],
   b: ['Excel', 'Word', 'Buchführung'],
 };
 const NAME = { a: 'Aurea', r: 'Rechnungsprüfer', s: 'Stundenzettel', n: 'NGO-Shield', m: 'Scrum-Projekt', b: 'Bürojob' };
